@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preventivo corsi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="blu">
+
+        <h1>PREVENTIVO CORSI DI FORMAZIONE</h1>
+
+        <form id="modulo">
+
+            <label for="nome">Nome referente:</label>
+            <input type="text" id="nome">
+
+            <label for="scelta">Corso:</label>
+            <select id="scelta">
+                <option>Java</option>
+                <option>Web Development</option>
+                <option>Python</option>
+            </select>
+
+            <label for="partecipanti">Numero partecipanti:</label>
+            <input type="number" id="partecipanti" min="1">
+
+            <label for="tipo">Modalità:</label>
+            <select id="tipo">
+                <option>Online</option>
+                <option>In presenza</option>
+            </select>
+
+            <button type="button" id="calcola">
+                Calcola preventivo
+            </button>
+
+            <button type="reset" id="togliere">
+                Azzera
+            </button>
+
+        </form>
+
+        <h2 id="numero">Riepilogo</h2>
+
+        <table id="tabella">
+
+            <tr>
+                <th>Partecipante</th>
+                <th>Costo individuale</th>
+            </tr>
+
+            <tbody id="risultato">
+            </tbody>
+
+        </table>
+
+        <h3 id="totale"></h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
